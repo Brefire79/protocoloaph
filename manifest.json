@@ -1,0 +1,43 @@
+{
+  "name": "PROTOCOLO APH - Triagem Pré-Hospitalar",
+  "short_name": "PROTOCOLO APH",
+  "description": "Aplicativo PWA para triagem e avaliação pré-hospitalar de vítimas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#007AFF",
+  "theme_color": "#007AFF",
+  "orientation": "portrait-primary",
+  "categories": ["medical", "health", "productivity"],
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%23007AFF'/%3E%3Ctext x='96' y='96' font-family='Arial' font-size='24' fill='white' text-anchor='middle' dy='.3em'%3EPROTOCOLO%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23007AFF'/%3E%3Ctext x='256' y='256' font-family='Arial' font-size='48' fill='white' text-anchor='middle' dy='.3em'%3EPROTOCOLO%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'%3E%3Crect width='1280' height='720' fill='%23f5f7fa'/%3E%3Ctext x='640' y='360' font-family='Arial' font-size='48' fill='%23333' text-anchor='middle' dy='.3em'%3EPROTOCOLO APH%3C/text%3E%3C/svg%3E",
+      "sizes": "1280x720",
+      "type": "image/svg+xml",
+      "form_factor": "wide"
+    }
+  ],
+  "features": [
+    "cross-origin-isolated",
+    "web-share"
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}
